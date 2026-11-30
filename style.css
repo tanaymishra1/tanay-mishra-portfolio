@@ -62,6 +62,31 @@ section h2 {
 }
 
 
+.featured {
+    border-left: 5px solid #003566;
+}
+
+.featured img {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+    margin: 10px auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.featured a {
+    color: #003566;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.featured a:hover {
+    text-decoration: underline;
+}
+
+
 .project {
     border: 1px solid #ddd;
     padding: 15px;
