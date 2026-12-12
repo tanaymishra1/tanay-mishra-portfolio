@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projects by Tanay Mishra: a rain-aware watering study with NOAA data, an engineering trade-off simulator and visualizer, and a desk cube in progress.">
+    <meta name="description" content="Projects by Tanay Mishra: a rain-aware watering study with NOAA data, an engineering trade-off simulator and visualizer, a desk cube in progress, and open-source contributions.">
     <meta name="author" content="Tanay Mishra">
     <meta property="og:title" content="Projects | Tanay Mishra">
     <meta property="og:description" content="Projects by Tanay Mishra: a rain-aware watering study with NOAA data, and an engineering trade-off simulator and visualizer.">
@@ -35,11 +35,8 @@
             Charlotte, plus a tested machine learning rain model.
         </p>
         <p>
-            I also checked the open-source pyet library's Hargreaves function
-            against my model, reported a documentation mismatch and sent a fix
-            (<a href="https://github.com/pyet-org/pyet/issues/103" target="_blank">issue #103</a>
-            and <a href="https://github.com/pyet-org/pyet/pull/104" target="_blank">pull request #104</a>,
-            both open).
+            While checking my model, I also found and fixed a documentation error
+            in the open-source pyet library (see Open Source below).
         </p>
         <a href="https://github.com/tanaymishra1/charlotte-rain-skip" target="_blank">
             GitHub
@@ -91,6 +88,25 @@
         </a>
     </div>
 
+</section>
+
+<section>
+    <h2>Open Source</h2>
+
+    <div class="project">
+        <h3>pyet (Python library for evapotranspiration)</h3>
+        <p><strong>Status:</strong> Merged, December 2026</p>
+        <p>
+            While checking my rain-skip water loss estimate against pyet, I found
+            that the formula in the documentation for its Hargreaves method didn't
+            match the code. With the default setting, the documented formula gave
+            about 6 times the real output. I reported it with a short script that
+            showed the difference, then sent a fix to the documentation, and the
+            maintainer merged it.
+        </p>
+        <a href="https://github.com/pyet-org/pyet/issues/103" target="_blank">Issue #103</a> |
+        <a href="https://github.com/pyet-org/pyet/pull/104" target="_blank">Pull request #104</a>
+    </div>
 </section>
 
 </body>
