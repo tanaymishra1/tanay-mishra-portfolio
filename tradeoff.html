@@ -22,7 +22,7 @@
 
     <header>
         <h1>Engineering Trade-Off Simulator</h1>
-        <p>Python • v2.0</p>
+        <p>Python • v3.0</p>
     </header>
 
     <section>
@@ -53,7 +53,24 @@
             <li>Torque under 5 costs a point and fails the torque check</li>
             <li>The score goes from 0, the worst design possible with your weights, to 100, the best</li>
             <li>Designs are ranked, and each one gets an evaluation and a design focus</li>
+            <li>You can add your own rules, like cost &lt;= 6, and designs that break one rank below every design that passes</li>
+            <li>The summary shows which designs no other design beats on every property, and how far each weight can move before 1st place changes</li>
         </ul>
+    </section>
+
+    <section>
+        <h2>What Changed in v3.0</h2>
+        <p>
+            Version 3 adds three things. You can set your own constraints, like
+            cost &lt;= 6, and a design that breaks one keeps its score but ranks
+            below every design that passes. The summary now lists the Pareto
+            frontier, the designs that no other design beats on every property.
+            And a weight check shows how far each priority can move before 1st
+            place changes, so I can tell a solid winner from one that only wins at
+            exactly my weights. The design focus is also based on how much each
+            property adds to the weighted score now, and the code has type hints
+            checked with mypy.
+        </p>
     </section>
 
     <section>
@@ -72,7 +89,7 @@
         <p>
             I'd like to add saved weight presets for different goals. The
             <a href="tradeoff-visualizer.html">Trade-Off Visualizer</a> is the web
-            version, with sliders and a chart.
+            version, with sliders, a chart and the same constraints.
         </p>
     </section>
 
