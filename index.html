@@ -37,6 +37,10 @@
         the lawn loses each day, the savings ranged from 27% to 65%.
     </p>
     <p>
+        I also ran it on three other cities. The same rule saved 21% in San Jose, 49% in
+        Durham and 70% in Miami.
+    </p>
+    <p>
         Next, I want to check the simulation against a real soil moisture sensor in a
         lawn.
     </p>
@@ -163,13 +167,15 @@
     <!-- PROJECT 1 -->
     <div class="project">
         <h3>Rain-Skip Check (Python, Data)</h3>
-        <p><strong>Status:</strong> v0.3 complete</p>
+        <p><strong>Status:</strong> v0.4 complete</p>
         <p>
             Uses 10 years of NOAA weather data to compare lawn watering schedules
             in Charlotte. 15.4% of a sprinkler timer's waterings came right after
             real rain. In simulation, a rule that estimates what the soil needs from
             each day's temperature and rain used 46% less water than the timer without
-            letting the lawn dry out. A machine learning rain model barely beat chance (AUC 0.61).
+            letting the lawn dry out. It also works for other cities, and saved from 21%
+            (San Jose) to 70% (Miami). A machine learning rain model barely beat chance
+            (AUC 0.61).
         </p>
         <a href="https://github.com/tanaymishra1/rain-skip" target="_blank">
             GitHub Repository
